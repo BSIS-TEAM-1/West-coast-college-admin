@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "mongodb": "^7.1.0"
+    "mongodb": "^7.9.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.14",
